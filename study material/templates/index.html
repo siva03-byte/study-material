@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Search Study Materials</h2>
+
+<input type="text" placeholder="Search Subject">
+
+<div class="stats">
+
+<div class="card">
+<h3>{{notes}}</h3>
+<p>Total Notes</p>
+</div>
+
+<div class="card">
+<h3>{{users}}</h3>
+<p>Total Users</p>
+</div>
+
+<div class="card">
+<h3>{{downloads}}</h3>
+<p>Total Downloads</p>
+</div>
+
+</div>
+
+<h2>Top Categories</h2>
+
+<a href="/category" class="btn">View Departments</a>
+
+{% endblock %}
